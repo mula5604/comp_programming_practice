@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1797696870 source:c:\msys64\ucrt64\comp_pro\green_bin\main.cpp
+	<algorithm>
+	<iostream>
+	<map>
+	<set>
+	<string>
+	<vector>
+
